@@ -1,17 +1,20 @@
 <h1 align='center'>EchoMimicV2: Towards Striking, Simplified, and Semi-Body Human Animation</h1>
 
 <div align='center'>
-    <a href='https://github.com/mengrang' target='_blank'>Rang Meng</a><sup></sup>&emsp;
-    <a href='https://github.com/' target='_blank'>Xingyu Zhang</a><sup></sup>&emsp;
-    <a href='https://lymhust.github.io/' target='_blank'>Yuming Li</a><sup></sup>&emsp;
-    <a href='https://github.com/' target='_blank'>Chenguang Ma</a><sup></sup>
+    <a href='https://github.com/mengrang' target='_blank'>Rang Meng</a><sup>1</sup>&emsp;
+    <a href='https://github.com/' target='_blank'>Xingyu Zhang</a>&emsp;
+    <a href='https://lymhust.github.io/' target='_blank'>Yuming Li</a><sup>2</sup>&emsp;
+    <a href='https://openreview.net/profile?id=~Chenguang_Ma3' target='_blank'>Chenguang Ma</a><sup>2</sup>
 </div>
-
 
 <div align='center'>
 Terminal Technology Department, Alipay, Ant Group.
 </div>
-<br>
+
+<p align='center'>
+    <sup>1</sup>Core Contributor&emsp;
+    <sup>2</sup>Corresponding Authors
+</p>
 <div align='center'>
     <a href='https://antgroup.github.io/ai/echomimic_v2/'><img src='https://img.shields.io/badge/Project-Page-blue'></a>
     <a href='https://huggingface.co/BadToBest/EchoMimicV2'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20HuggingFace-Model-yellow'></a>
@@ -19,6 +22,7 @@ Terminal Technology Department, Alipay, Ant Group.
     <a href='https://modelscope.cn/models/BadToBest/EchoMimicV2'><img src='https://img.shields.io/badge/ModelScope-Model-purple'></a>
     <!--<a href='https://antgroup.github.io/ai/echomimic_v2/'><img src='https://img.shields.io/badge/ModelScope-Demo-purple'></a>-->
     <a href='https://arxiv.org/abs/2411.10061'><img src='https://img.shields.io/badge/Paper-Arxiv-red'></a>
+    <a href='https://openaccess.thecvf.com/content/CVPR2025/papers/Meng_EchoMimicV2_Towards_Striking_Simplified_and_Semi-Body_Human_Animation_CVPR_2025_paper.pdf'><img src='https://img.shields.io/badge/Paper-CVPR2025-blue'></a>
     <a href='https://github.com/antgroup/echomimic_v2/blob/main/assets/halfbody_demo/wechat_group.png'><img src='https://badges.aleen42.com/src/wechat.svg'></a>
 </div>
 <div align='center'>
@@ -29,8 +33,11 @@ Terminal Technology Department, Alipay, Ant Group.
 ## &#x1F680; EchoMimic Series
 * EchoMimicV1: Lifelike Audio-Driven Portrait Animations through Editable Landmark Conditioning. [GitHub](https://github.com/antgroup/echomimic)
 * EchoMimicV2: Towards Striking, Simplified, and Semi-Body Human Animation. [GitHub](https://github.com/antgroup/echomimic_v2)
+* EchoMimicV3: 1.3B Parameters are All You Need for Unified Multi-Modal and Multi-Task Human Animation. [GitHub](https://github.com/antgroup/echomimic_v3)
 
 ## &#x1F4E3; Updates
+* [2025.08.09] 🔥🔥 We update the EchoMimicV3 and release the code.
+* [2025.02.27] 🔥 EchoMimicV2 is accepted by CVPR 2025.
 * [2025.01.16] 🔥 Please check out the [discussions](https://github.com/antgroup/echomimic_v2/discussions) to learn how to start EchoMimicV2.
 * [2025.01.16] 🚀🔥 [GradioUI for Accelerated EchoMimicV2](https://github.com/antgroup/echomimic_v2/blob/main/app_acc.py) is now available.
 * [2025.01.03] 🚀🔥 **One Minute is All You Need to Generate Video**. [Accelerated EchoMimicV2](https://github.com/antgroup/echomimic_v2/blob/main/infer_acc.py) are released. The inference speed can be improved by 9x (from ~7mins/120frames to ~50s/120frames on A100 GPU).
@@ -268,14 +275,32 @@ If we missed any open-source projects or related articles, we would like to comp
 If you find our work useful for your research, please consider citing the paper :
 
 ```
-@misc{meng2024echomimicv2,
+@article{meng2024echomimicv2,
   title={EchoMimicV2: Towards Striking, Simplified, and Semi-Body Human Animation},
-  author={Rang Meng, Xingyu Zhang, Yuming Li, Chenguang Ma},
-  year={2024},
-  eprint={2411.10061},
-  archivePrefix={arXiv}
+  author={Meng, Rang and Zhang, Xingyu and Li, Yuming and Ma, Chenguang},
+  journal={arXiv preprint arXiv:2411.10061},
+  year={2024}
+}
+@article{meng2025echomimicv3,
+  title={Echomimicv3: 1.3 b parameters are all you need for unified multi-modal and multi-task human animation},
+  author={Meng, Rang and Wang, Yan and Wu, Weipeng and Zheng, Ruobing and Li, Yuming and Ma, Chenguang},
+  journal={arXiv preprint arXiv:2507.03905},
+  year={2025}
+}
+@article{meng2026echotorrent,
+  title={EchoTorrent: Towards Swift, Sustained, and Streaming Multi-Modal Video Generation},
+  author={Meng, Rang and Wu, Weipeng and Yin, Yingjie and Li, Yuming and Ma, Chenguang},
+  journal={arXiv preprint arXiv:2602.13669},
+  year={2026}
 }
 ```
 
 ## &#x1F31F; Star History
 [![Star History Chart](https://api.star-history.com/svg?repos=antgroup/echomimic_v2&type=Date)](https://star-history.com/#antgroup/echomimic_v2&Date)
+
+
+
+
+
+
+
